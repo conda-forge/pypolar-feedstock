@@ -1,13 +1,13 @@
 {% set name = "pypolar" %}
-{% set version = "1.2.0" %}
+{% set version = "1.3.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pypolar-{{ version }}.tar.gz
-  sha256: f599ce08e18692719a539a966fe01576d41119d4c5cd75a71af3175e8d7171c1
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pypolar-{{ version }}.tar.gz
+  sha256: 986625a4ee52ccded93c19d02ba09a65b710971ce15ef7151aec696bb0ffd452
 
 build:
   noarch: python
